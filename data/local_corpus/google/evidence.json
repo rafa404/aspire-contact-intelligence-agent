@@ -1,0 +1,56 @@
+[
+  {
+    "company": "Google",
+    "domain": "google.com",
+    "title": "Official Google press releases",
+    "url": "https://press.google.com/",
+    "snippet": "Google company profile, products, and news announcements.",
+    "source_type": "official_press",
+    "retrieval_text": "Google press release official news corporate info"
+  },
+  {
+    "company": "Google",
+    "domain": "google.com",
+    "title": "Google Investor Relations",
+    "url": "https://abc.xyz/investor/",
+    "snippet": "Alphabet Inc. financial updates, quarterly earnings reports, and shareholder information.",
+    "source_type": "official_investor",
+    "retrieval_text": "Google investor relations Alphabet quarterly earnings shareholder report financial"
+  },
+  {
+    "company": "Google",
+    "domain": "google.com",
+    "title": "Google Procurement & Bidding",
+    "url": "https://procurement.google.com/",
+    "snippet": "Guidelines and notices for Google vendors, suppliers, and procurement bidding.",
+    "source_type": "official_procurement",
+    "retrieval_text": "Google procurement bidding vendor supplier contract notice RFP"
+  },
+  {
+    "company": "Google",
+    "domain": "google.com",
+    "title": "Google Sustainability & Responsibility",
+    "url": "https://sustainability.google/",
+    "snippet": "Google's commitments to carbon-free energy, waste reduction, and sustainable operations.",
+    "source_type": "official_responsibility",
+    "retrieval_text": "Google sustainability environmental responsibility carbon free energy"
+  },
+  {
+    "company": "Google",
+    "domain": "google.com",
+    "title": "Google for Startups",
+    "url": "https://startup.google.com/",
+    "snippet": "Resources, acceleration programs, and funding opportunities for emerging tech startups.",
+    "source_type": "official_startups",
+    "retrieval_text": "Google for startups accelerator program funding resources tech founders"
+  },
+  {
+    "company": "Google",
+    "domain": "google.com",
+    "title": "Official Google company news",
+    "url": "https://blog.google/company-news/",
+    "snippet": "Short public-source news summary and updates from Google leadership.",
+    "source_type": "official_news",
+    "retrieval_text": "Google blog official company news updates leadership announcement"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "press@google.com": [
+    {
+      "query": "\"press@google.com\"",
+      "title": "Official Google press releases",
+      "url": "https://press.google.com/",
+      "snippet": "Google company profile, products, and news announcements.",
+      "source_type": "official_press",
+      "retrieved_at": "2026-06-19T00:00:00Z"
+    },
+    {
+      "query": "\"press@google.com\"",
+      "title": "Google Investor Relations",
+      "url": "https://abc.xyz/investor/",
+      "snippet": "Alphabet Inc. financial updates, quarterly earnings reports, and shareholder information.",
+      "source_type": "official_investor",
+      "retrieved_at": "2026-06-19T00:00:00Z"
+    },
+    {
+      "query": "\"press@google.com\"",
+      "title": "Official Google company news",
+      "url": "https://blog.google/company-news/",
+      "snippet": "Short public-source news summary and updates from Google leadership.",
+      "source_type": "official_news",
+      "retrieved_at": "2026-06-19T00:00:00Z"
+    }
+  ],
+  "contact@microsoft.com": [
+    {
+      "query": "\"contact@microsoft.com\"",
+      "title": "Microsoft News Center",
+      "url": "https://news.microsoft.com/",
+      "snippet": "Official Microsoft press release, news articles, and product launch announcements.",
+      "source_type": "official_press",
+      "retrieved_at": "2026-06-19T00:00:00Z"
+    },
+    {
+      "query": "\"contact@microsoft.com\"",
+      "title": "Microsoft Investor Relations",
+      "url": "https://www.microsoft.com/investor/",
+      "snippet": "Microsoft financial news, shareholder updates, quarterly earnings reports, and annual reports.",
+      "source_type": "official_investor",
+      "retrieved_at": "2026-06-19T00:00:00Z"
+    },
+    {
+      "query": "\"contact@microsoft.com\"",
+      "title": "Microsoft Corporate Profile",
+      "url": "https://www.microsoft.com/about/",
+      "snippet": "Overview of Microsoft mission, corporate culture, leadership, and company facts.",
+      "source_type": "company_profile",
+      "retrieved_at": "2026-06-19T00:00:00Z"
+    }
+  ]
+}

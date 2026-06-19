@@ -1,0 +1,56 @@
+[
+  {
+    "company": "Microsoft",
+    "domain": "microsoft.com",
+    "title": "Microsoft News Center",
+    "url": "https://news.microsoft.com/",
+    "snippet": "Official Microsoft press release, news articles, and product launch announcements.",
+    "source_type": "official_press",
+    "retrieval_text": "Microsoft news center press release official product launch"
+  },
+  {
+    "company": "Microsoft",
+    "domain": "microsoft.com",
+    "title": "Microsoft Investor Relations",
+    "url": "https://www.microsoft.com/investor/",
+    "snippet": "Microsoft financial news, shareholder updates, quarterly earnings reports, and annual reports.",
+    "source_type": "official_investor",
+    "retrieval_text": "Microsoft investor relations financial news shareholder earnings annual report"
+  },
+  {
+    "company": "Microsoft",
+    "domain": "microsoft.com",
+    "title": "Microsoft Procurement Services",
+    "url": "https://procurement.microsoft.com/",
+    "snippet": "Information, guidelines, and bidding request templates (RFPs) for Microsoft suppliers.",
+    "source_type": "official_procurement",
+    "retrieval_text": "Microsoft procurement services vendor supplier bidding request for proposal RFP contract"
+  },
+  {
+    "company": "Microsoft",
+    "domain": "microsoft.com",
+    "title": "Microsoft Corporate Responsibility",
+    "url": "https://www.microsoft.com/corporate-responsibility/",
+    "snippet": "Microsoft's commitment to social responsibility, digital inclusion, and carbon reduction goals.",
+    "source_type": "official_responsibility",
+    "retrieval_text": "Microsoft corporate responsibility social impact sustainability digital inclusion"
+  },
+  {
+    "company": "Microsoft",
+    "domain": "microsoft.com",
+    "title": "Microsoft for Startups Founders Hub",
+    "url": "https://startups.microsoft.com/",
+    "snippet": "Free cloud credits, mentoring, and funding opportunities for early-stage software companies.",
+    "source_type": "official_startups",
+    "retrieval_text": "Microsoft for startups founders hub cloud credits mentoring funding software"
+  },
+  {
+    "company": "Microsoft",
+    "domain": "microsoft.com",
+    "title": "Microsoft Corporate Profile",
+    "url": "https://www.microsoft.com/about/",
+    "snippet": "Overview of Microsoft mission, corporate culture, leadership, and company facts.",
+    "source_type": "company_profile",
+    "retrieval_text": "Microsoft about corporate profile mission culture leadership"
+  }
+]
